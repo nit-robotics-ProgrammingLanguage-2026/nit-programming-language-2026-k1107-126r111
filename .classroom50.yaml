@@ -1,0 +1,13 @@
+schema: "classroom50/repo-config/v1"
+classroom: "nit-programming-language-2026"
+assignment: "k1107"
+secret: "nmm2dsr0"
+owner:
+  username: "126R111"
+  id: 334771140
+  accepted_at: "2026-12-14T08:50:36Z"
+source:
+  owner: "nit-robotics-ProgrammingLanguage-2026"
+  owner_id: 326343566
+  repo: "template-task1107-ai_vs_human_bin"
+  branch: "main"
